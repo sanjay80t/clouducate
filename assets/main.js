@@ -1,15 +1,15 @@
-// Paste a form service URL (Formspree, Zoho Forms webhook, etc.) to receive enquiries directly.
-const FORM_ENDPOINT = '';
 const EMAIL = 'hello@clouducate.tech';
 const WHATSAPP = '919321369000';
 
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const root = document.body.dataset.root || '';
+const FORM_ENDPOINT = document.body.dataset.form;
+const GA_ID = document.body.dataset.ga;
 const make = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const bySlug = Object.fromEntries(window.COURSES.map(c => [c.s, c]));
-const courseURL = c => `${root}courses/${c.s}.html`;
+const bySlug = Object.fromEntries((window.COURSES || []).map(c => [c.s, c]));
+const courseURL = c => `/courses/${c.s}`;
 
 /* menu */
 const menu = $('.menu'), nav = $('#nav'), megaBtn = $('#megabtn'), mega = $('#mega');
@@ -23,6 +23,7 @@ const pal = $('#palette'), palIn = $('input', pal), palList = $('ul', pal);
 let cursor = 0;
 function renderPalette() {
   const words = palIn.value.toLowerCase().split(/\s+/).filter(Boolean);
+  if (!window.COURSES) return;
   const hits = window.COURSES
     .map(c => ({ c, score: words.every(w => c.x.includes(w)) ? words.reduce((n, w) => n + (c.t.toLowerCase().includes(w) ? 2 : 1), 0) : -1 }))
     .filter(h => h.score >= 0).sort((a, b) => b.score - a.score).slice(0, 8);
@@ -31,7 +32,13 @@ function renderPalette() {
     make('li', {}, make('a', { href: courseURL(c), className: i ? '' : 'on' }, make('span', { textContent: c.t }), make('small', { textContent: c.h })))));
   $('p', pal).textContent = hits.length ? 'Use the arrow keys, then press Enter. Press Esc to close.' : 'Nothing matches yet. Try another tool or topic, or ask us for a custom outline.';
 }
-const openPalette = () => { if (!pal.open) { pal.showModal(); palIn.value = ''; renderPalette(); palIn.focus(); } };
+let loading;
+const loadCourses = () => {
+  if (window.COURSES || loading) return;
+  loading = make('script', { src: `${root}assets/courses.js`, onload: renderPalette, onerror: () => { loading.remove(); loading = null; } });
+  document.head.append(loading);
+};
+const openPalette = () => { if (!pal.open) { pal.showModal(); palIn.value = ''; loadCourses(); renderPalette(); palIn.focus(); } };
 $$('[data-search]').forEach(b => b.addEventListener('click', openPalette));
 document.addEventListener('keydown', e => {
   if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); openPalette(); }
@@ -125,10 +132,10 @@ if (finder) {
         ...opts.map(([label, value]) => make('button', { type: 'button', textContent: label, onclick: e => { e.stopPropagation(); answers.push(value); show(true); } }))));
     } else {
       const [who, area, code] = answers;
-      const next = { me: ['Ask about a batch', 'contact.html'], team: ['Request a proposal', 'corporate-training.html#proposal'], college: ['See TechLaunch', 'techlaunch.html'] }[who];
+      const next = { me: ['Ask about a batch', '/contact'], team: ['Request a proposal', '/corporate-training#proposal'], college: ['See TechLaunch', '/techlaunch'] }[who];
       box.replaceChildren(make('h3', { textContent: 'Courses that fit you' }),
         make('ul', { className: 'picks' }, ...picks[area][code].map(s => bySlug[s]).filter(Boolean).map(c => make('li', {}, make('a', { href: courseURL(c) }, c.t, make('small', { textContent: c.h }))))),
-        make('a', { className: 'btn sm', href: root + next[1], textContent: next[0] }), ' ',
+        make('a', { className: 'btn sm', href: next[1], textContent: next[0] }), ' ',
         make('button', { type: 'button', className: 'link', textContent: 'Start again', onclick: () => { answers.length = 0; show(true); } }));
     }
     if (focus) $('button,a', box).focus({ preventScroll: true });
@@ -255,34 +262,78 @@ if (subnav) {
 }
 
 /* enquiry forms */
+const track = (name, params = {}) => { if (window.gtag) window.gtag('event', name, params); };
 $$('form.ask').forEach(form => {
   const course = new URLSearchParams(location.search).get('course');
   if (course) form.elements.Course.value = course;
-  const status = $('[role=status]', form);
+  const status = $('[role=status]', form), send = $('[value=mail]', form);
   form.addEventListener('submit', async e => {
     e.preventDefault();
     const data = new FormData(form);
+    const trap = data.get('_honey');
+    data.delete('_honey');
     const subject = `${form.dataset.subject} from ${data.get('Name')}`;
     const text = [...data].filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`).join('\n');
+    const sent = method => track('generate_lead', { method, form_name: form.dataset.subject });
+    if (trap) return;
     if (e.submitter?.value === 'wa') {
       window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(subject + '\n' + text)}`, '_blank', 'noopener');
       status.textContent = 'WhatsApp is opening with your message. Press send there.';
-    } else if (FORM_ENDPOINT) {
-      status.textContent = 'Sending...';
-      try {
-        const r = await fetch(FORM_ENDPOINT, { method: 'POST', body: data, headers: { Accept: 'application/json' } });
-        if (!r.ok) throw new Error(r.status);
-        form.reset();
-        status.textContent = 'Sent. We will reply by email.';
-      } catch {
-        status.textContent = `Your message was not sent. Please email ${EMAIL}.`;
-      }
-    } else {
-      location.href = `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`;
-      status.textContent = `Your email app is opening. Press send there, or write to ${EMAIL}.`;
+      sent('whatsapp');
+      return;
+    }
+    status.textContent = 'Sending...';
+    send.disabled = true;
+    data.append('_subject', subject);
+    data.append('_replyto', data.get('Email'));
+    data.append('_template', 'table');
+    data.append('Page', location.href);
+    try {
+      const r = await fetch(FORM_ENDPOINT, { method: 'POST', body: data, headers: { Accept: 'application/json' }, signal: AbortSignal.timeout(15000) });
+      const reply = await r.json();
+      if (!r.ok || String(reply.success) === 'false') throw new Error(reply.message || r.status);
+      form.reset();
+      status.textContent = 'Sent. We will reply by email.';
+      sent('form');
+    } catch {
+      status.replaceChildren('Your message was not sent. ', make('a', {
+        href: `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`,
+        textContent: `Email it to ${EMAIL}`,
+      }), ' or use WhatsApp.');
+    } finally {
+      send.disabled = false;
     }
   });
 });
+
+/* analytics: only when an ID is set, and only after the visitor accepts */
+if (GA_ID) {
+  const start = () => {
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', GA_ID);
+    document.head.append(make('script', { async: true, src: `https://www.googletagmanager.com/gtag/js?id=${GA_ID}` }));
+  };
+  const saved = (() => { try { return localStorage.getItem('consent'); } catch { return null; } })();
+  if (saved === 'yes') start();
+  else if (saved !== 'no') {
+    const answer = yes => () => {
+      try { localStorage.setItem('consent', yes ? 'yes' : 'no'); } catch { /* storage blocked: ask again next time */ }
+      bar.remove();
+      if (yes) start();
+    };
+    const bar = make('div', { className: 'consent', role: 'region', ariaLabel: 'Cookie choice' },
+      make('p', {}, 'May we use analytics cookies to count visits and enquiries? ', make('a', { href: '/privacy', textContent: 'Privacy' })),
+      make('button', { type: 'button', className: 'btn sm', textContent: 'Accept', onclick: answer(true) }),
+      make('button', { type: 'button', className: 'btn alt sm', textContent: 'Decline', onclick: answer(false) }));
+    document.body.append(bar);
+  }
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href^="tel:"],a[href^="mailto:"],a[href^="https://wa.me/"]');
+    if (a) track('contact_click', { method: a.protocol === 'tel:' ? 'phone' : a.protocol === 'mailto:' ? 'email' : 'whatsapp' });
+  });
+}
 
 /* videos: load the YouTube player only when asked */
 $$('.play').forEach(b => b.addEventListener('click', () => {

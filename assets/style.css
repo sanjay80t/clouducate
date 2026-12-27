@@ -290,3 +290,8 @@ form.ask [role=status]:empty{display:none}
 .cover span{font:800 1.6rem var(--head);color:var(--sky)}
 .stages button b{display:inline-block;margin-right:4px}
 @media(min-width:1021px) and (max-width:1200px){.top nav>a,.top nav>button{padding:10px 5px;font-size:.82rem}.top>.wrap{gap:10px}.logo img{width:100px}}
+
+/* analytics consent */
+.consent{position:fixed;left:16px;right:80px;bottom:16px;z-index:50;max-width:620px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--lift);padding:14px 18px;font-size:.9rem}
+.consent p{flex:1 1 260px}
+.more{display:inline-block;padding:4px 0}

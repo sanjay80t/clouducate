@@ -3,82 +3,93 @@
 > Instructor-led Cloud, Data and AI training. E-1002, 10th Floor, Bhagwati Imperia, Plot No. 1, Sector 9, Ulwe, Navi Mumbai 410206. hello@clouducate.tech
 
 ## Courses
-- [Generative AI and Agentic AI](https://clouducate.tech/courses/generative-agentic-ai.html): Go from prompts to working AI workflows with Copilot, Claude, n8n and RAG, and finish with your own capstone.
-- [Claude Code for Software Engineering](https://clouducate.tech/courses/claude-code.html): Build, test, debug and review real code with Claude Code, skills, MCP and multi-agent workflows.
-- [Microsoft 365 Copilot and AI Agents](https://clouducate.tech/courses/microsoft-365-copilot-agents.html): Get more done in Office apps, then build agents with Agent Builder and Copilot Studio.
-- [AWS Cloud Engineering, CloudFormation and AWS AI](https://clouducate.tech/courses/aws-cloud-engineering.html): Design, deploy and secure AWS infrastructure, automate it, and add AI services.
-- [Azure Databricks Data Engineering](https://clouducate.tech/courses/azure-databricks.html): From Azure fundamentals to streaming, Delta Lake, Unity Catalog and RAG agents.
-- [Snowflake Data Cloud](https://clouducate.tech/courses/snowflake.html): Load, secure, share and tune data in Snowflake.
-- [Power BI](https://clouducate.tech/courses/power-bi.html): Prepare data, model it, write DAX and publish dashboards.
-- [Claude Cowork and AI Agents (No Code)](https://clouducate.tech/courses/claude-cowork-ai-agents.html): Automate everyday workflows with agents, skills and plugins. No coding needed.
-- [AI for Leaders](https://clouducate.tech/courses/ai-for-leaders.html): Decide where AI pays off, how to govern it and how to measure the return.
-- [Generative AI, RAG and Agentic AI for Developers](https://clouducate.tech/courses/gen-ai-rag-agentic-ai.html): Build retrieval pipelines and multi-step agents in code, from embeddings to deployment.
-- [Prompt Engineering, RAG, Agentic AI and Vibe Coding](https://clouducate.tech/courses/genai-vibe-coding.html): A longer programme that takes you from prompting to agents and AI-assisted coding.
-- [AI for SDLC Optimisation](https://clouducate.tech/courses/ai-for-sdlc.html): Apply generative and agentic AI to every stage of software delivery.
-- [Prompt Engineering, Agentic AI and MCP](https://clouducate.tech/courses/prompt-agentic-mcp.html): Prompt well, build agents, and connect them to real tools with Model Context Protocol.
-- [Agentic AI and Model Context Protocol (MCP)](https://clouducate.tech/courses/agentic-ai-mcp.html): Design agents that use tools safely through MCP.
-- [Agentic AI with No-Code and Low-Code Tools](https://clouducate.tech/courses/agentic-ai-no-code.html): Build useful agents and automations without writing much code.
-- [Building AI Agents](https://clouducate.tech/courses/ai-agents.html): Understand how agents plan, remember and use tools, then build them.
-- [LLMs and Agents](https://clouducate.tech/courses/llm-and-agents.html): How large language models work, and how to turn them into agents.
-- [Prompt Engineering](https://clouducate.tech/courses/prompt-engineering.html): Write prompts that give reliable answers, then test and improve them.
-- [Generative AI using Python](https://clouducate.tech/courses/generative-ai-python.html): Build generative AI applications in Python.
-- [Small Language Models (SLM)](https://clouducate.tech/courses/slm.html): Choose, fine-tune and deploy compact models that cost less to run.
-- [AI Red Teaming and LLM Security](https://clouducate.tech/courses/ai-red-teaming-security.html): Test AI systems the way an attacker would, then design the guardrails.
-- [Claude AI for Agentic Development](https://clouducate.tech/courses/claude-agentic-development.html): Develop agentic applications with Claude, its API and MCP.
-- [Claude Code and Agents](https://clouducate.tech/courses/claude-code-agents.html): Go further with subagents, hooks, automation and agent workflows.
-- [Claude AI Enablement](https://clouducate.tech/courses/claude-ai-enablement.html): Help your whole team work faster and more safely with Claude.
-- [Claude Certified Architect Exam Preparation (CCA-F)](https://clouducate.tech/courses/claude-certified-architect.html): Exam-focused preparation with scenarios and practice.
-- [GitHub Copilot for Developers](https://clouducate.tech/courses/github-copilot.html): Turn Copilot into a dependable partner for refactoring, testing and documentation.
-- [AI-Assisted Coding with Codeium](https://clouducate.tech/courses/codeium.html): Code faster with an AI assistant inside your editor.
-- [Developing Microsoft 365 Agents](https://clouducate.tech/courses/m365-agents.html): Build and publish agents for Microsoft 365.
-- [Azure AI Agents with AI Foundry and Semantic Kernel](https://clouducate.tech/courses/azure-ai-agents.html): Build agents on Azure that search, call functions, run code and work together.
-- [AI with the Microsoft Stack](https://clouducate.tech/courses/ai-microsoft-stack.html): Put Microsoft's AI services to work across your organisation.
-- [AI Mindset Workshop](https://clouducate.tech/courses/ai-mindset-workshop.html): A lively one-day start that shows your team what AI can do for them.
-- [AI Reboot Programme](https://clouducate.tech/courses/ai-reboot.html): Refresh your skills for an AI-first workplace.
-- [Microsoft AI Transformation Leader (AB-731)](https://clouducate.tech/courses/ai-transformation-leader-ab731.html): Prepare for the AB-731 certification and lead AI adoption with confidence.
-- [AI for Finance](https://clouducate.tech/courses/ai-for-finance.html): AI concepts, tools and use cases for finance work.
-- [AI in Legal and Compliance](https://clouducate.tech/courses/ai-legal-compliance.html): Use AI for legal and compliance work, and manage the risks.
-- [Generative AI for Marketing](https://clouducate.tech/courses/generative-ai-marketing.html): Create, personalise and measure campaigns with generative AI.
-- [Data Literacy](https://clouducate.tech/courses/data-literacy.html): Read, question and explain data with confidence.
-- [Agile in Action](https://clouducate.tech/courses/agile-in-action.html): Practise agile ways of working through hands-on exercises.
-- [Machine Learning with Python](https://clouducate.tech/courses/python-machine-learning.html): Python for data science, then your first machine learning models.
-- [Advanced Machine Learning with Python](https://clouducate.tech/courses/advanced-machine-learning-python.html): Stronger models, better evaluation and tuning.
-- [Machine Learning and MLOps on AWS](https://clouducate.tech/courses/machine-learning-mlops-aws.html): Prepare data, train and tune models, then ship and monitor them.
-- [Amazon SageMaker](https://clouducate.tech/courses/aws-sagemaker.html): Build, train and deploy models with SageMaker.
-- [Machine Learning with Databricks](https://clouducate.tech/courses/databricks-machine-learning.html): Take a model from raw data to production on Databricks.
-- [Generative AI with Databricks](https://clouducate.tech/courses/generative-ai-databricks.html): Build and govern generative AI applications on Databricks.
-- [Machine Learning and Generative AI with Snowflake Cortex](https://clouducate.tech/courses/snowflake-cortex-ml-genai.html): Run ML and LLM functions where your data already lives.
-- [Generative AI with Amazon Bedrock](https://clouducate.tech/courses/aws-bedrock.html): Build, deploy and monitor generative AI applications on AWS with Python.
-- [AWS Professional Programme](https://clouducate.tech/courses/aws-multi-module.html): A modular AWS programme you can shape to your team's roles.
-- [AWS AI, ML and Bedrock Services](https://clouducate.tech/courses/aws-ai-ml-services.html): Bedrock, Lex, Comprehend, Rekognition and the data services around them.
-- [AWS Technical Essentials and Data Warehousing](https://clouducate.tech/courses/aws-technical-essentials-warehousing.html): Core AWS services plus warehousing on Amazon Redshift.
-- [Azure Cloud Fundamentals to Practitioner](https://clouducate.tech/courses/azure-cloud-engineering.html): Five days across Azure compute, storage, networking, identity and operations.
-- [Cloud Foundations with AWS and Azure](https://clouducate.tech/courses/aws-azure-foundations.html): Meet both leading clouds and learn how they compare.
-- [Databricks on AWS](https://clouducate.tech/courses/databricks-on-aws.html): Build a governed medallion lakehouse with pipelines, orchestration and CI/CD.
-- [Amazon S3 and Databricks: Foundations to Good Practice](https://clouducate.tech/courses/aws-s3-databricks.html): Store data well on S3 and process it with Databricks.
-- [Databricks Data Engineering Bootcamp](https://clouducate.tech/courses/databricks-data-engineering-grads.html): A two-week bootcamp that makes graduates productive data engineers.
-- [Python, PySpark and Databricks on Azure](https://clouducate.tech/courses/python-pyspark-databricks.html): Learn Python and Spark, then build pipelines on Databricks.
-- [Databricks SQL for Data Analysts](https://clouducate.tech/courses/databricks-sql-analysts.html): Query, visualise and share lakehouse data with Databricks SQL.
-- [Data Analysis using Databricks](https://clouducate.tech/courses/data-analysis-databricks.html): Explore and analyse large datasets on Databricks.
-- [AWS Data Engineering](https://clouducate.tech/courses/aws-data-engineering.html): Ten days on ingestion, processing, warehousing and orchestration on AWS.
-- [Azure Data Engineering with Synapse](https://clouducate.tech/courses/azure-data-engineering-synapse.html): Build warehouses and pipelines with Azure Synapse Analytics.
-- [Azure Data Factory](https://clouducate.tech/courses/azure-data-factory.html): Move and transform data with pipelines, triggers and monitoring.
-- [Microsoft Fabric](https://clouducate.tech/courses/microsoft-fabric.html): Lakehouses, warehousing, Spark, real-time analytics and Power BI on one platform.
-- [Snowflake with Snowpark](https://clouducate.tech/courses/snowflake-snowpark.html): Write data pipelines and applications in Python inside Snowflake.
-- [Snowflake Cortex AI](https://clouducate.tech/courses/snowflake-cortex-ai.html): Forecasting, classification, anomaly detection and LLM functions in Snowflake.
-- [Snowflake SQL](https://clouducate.tech/courses/snowflake-sql.html): Write confident SQL on Snowflake.
-- [Snowflake with dbt](https://clouducate.tech/courses/snowflake-dbt.html): Model, test, document and automate transformations with dbt.
-- [dbt (Data Build Tool)](https://clouducate.tech/courses/dbt.html): Bring software engineering habits to your data transformations.
-- [Apache Hudi](https://clouducate.tech/courses/apache-hudi.html): Upserts, incremental processing and table services on your data lake.
-- [Apache Polaris](https://clouducate.tech/courses/apache-polaris.html): An open catalogue for Apache Iceberg tables.
-- [SQL Analysis with Amazon Athena](https://clouducate.tech/courses/sql-aws-athena.html): Query data in S3 with SQL, without managing servers.
-- [SQL with Real Scenarios](https://clouducate.tech/courses/sql-scenarios.html): Sharpen SQL through day-wise, scenario-based practice.
-- [Advanced Power BI](https://clouducate.tech/courses/power-bi-advanced.html): Advanced DAX, modelling, performance and security.
-- [Data Science with Pandas and Power BI](https://clouducate.tech/courses/data-science-pandas-power-bi.html): Analyse data in Python and present it in Power BI.
-- [Data Analytics](https://clouducate.tech/courses/data-analytics.html): A structured path from raw data to decisions.
-- [Tableau](https://clouducate.tech/courses/tableau.html): Connect data, build visuals and tell clear stories with dashboards.
-- [Advanced Tableau](https://clouducate.tech/courses/tableau-advanced.html): Level of detail expressions, parameters, large data and row-level security.
-- [Qlik Sense](https://clouducate.tech/courses/qlik-sense.html): Script, model and visualise data, and master set analysis.
-- [Sigma Computing](https://clouducate.tech/courses/sigma-computing.html): Spreadsheet-style analytics on your cloud warehouse.
-- [Amazon QuickSight](https://clouducate.tech/courses/amazon-quicksight.html): Query a data lake, build analyses and share dashboards on AWS.
-- [Amazon Quick Suite](https://clouducate.tech/courses/amazon-quick-suite.html): Move from dashboards to agentic AI with Amazon Quick Suite.
+- [Generative AI and Agentic AI](https://clouducate.tech/courses/generative-agentic-ai): Go from prompts to working AI workflows with Copilot, Claude, n8n and RAG, and finish with your own capstone.
+- [Claude Code for Software Engineering](https://clouducate.tech/courses/claude-code): Build, test, debug and review real code with Claude Code, skills, MCP and multi-agent workflows.
+- [Microsoft 365 Copilot and AI Agents](https://clouducate.tech/courses/microsoft-365-copilot-agents): Get more done in Office apps, then build agents with Agent Builder and Copilot Studio.
+- [AWS Cloud Engineering, CloudFormation and AWS AI](https://clouducate.tech/courses/aws-cloud-engineering): Design, deploy and secure AWS infrastructure, automate it, and add AI services.
+- [Azure Databricks Data Engineering](https://clouducate.tech/courses/azure-databricks): From Azure fundamentals to streaming, Delta Lake, Unity Catalog and RAG agents.
+- [Snowflake Data Cloud](https://clouducate.tech/courses/snowflake): Load, secure, share and tune data in Snowflake.
+- [Power BI](https://clouducate.tech/courses/power-bi): Prepare data, model it, write DAX and publish dashboards.
+- [Claude Cowork and AI Agents (No Code)](https://clouducate.tech/courses/claude-cowork-ai-agents): Automate everyday workflows with agents, skills and plugins. No coding needed.
+- [AI for Leaders](https://clouducate.tech/courses/ai-for-leaders): Decide where AI pays off, how to govern it and how to measure the return.
+- [Generative AI, RAG and Agentic AI for Developers](https://clouducate.tech/courses/gen-ai-rag-agentic-ai): Build retrieval pipelines and multi-step agents in code, from embeddings to deployment.
+- [Prompt Engineering, RAG, Agentic AI and Vibe Coding](https://clouducate.tech/courses/genai-vibe-coding): A longer programme that takes you from prompting to agents and AI-assisted coding.
+- [AI for SDLC Optimisation](https://clouducate.tech/courses/ai-for-sdlc): Apply generative and agentic AI to every stage of software delivery.
+- [Prompt Engineering, Agentic AI and MCP](https://clouducate.tech/courses/prompt-agentic-mcp): Prompt well, build agents, and connect them to real tools with Model Context Protocol.
+- [Agentic AI and Model Context Protocol (MCP)](https://clouducate.tech/courses/agentic-ai-mcp): Design agents that use tools safely through MCP.
+- [Agentic AI with No-Code and Low-Code Tools](https://clouducate.tech/courses/agentic-ai-no-code): Build useful agents and automations without writing much code.
+- [Building AI Agents](https://clouducate.tech/courses/ai-agents): Understand how agents plan, remember and use tools, then build them.
+- [LLMs and Agents](https://clouducate.tech/courses/llm-and-agents): How large language models work, and how to turn them into agents.
+- [Prompt Engineering](https://clouducate.tech/courses/prompt-engineering): Write prompts that give reliable answers, then test and improve them.
+- [Generative AI using Python](https://clouducate.tech/courses/generative-ai-python): Build generative AI applications in Python.
+- [Small Language Models (SLM)](https://clouducate.tech/courses/slm): Choose, fine-tune and deploy compact models that cost less to run.
+- [AI Red Teaming and LLM Security](https://clouducate.tech/courses/ai-red-teaming-security): Test AI systems the way an attacker would, then design the guardrails.
+- [Claude AI for Agentic Development](https://clouducate.tech/courses/claude-agentic-development): Develop agentic applications with Claude, its API and MCP.
+- [Claude Code and Agents](https://clouducate.tech/courses/claude-code-agents): Go further with subagents, hooks, automation and agent workflows.
+- [Claude AI Enablement](https://clouducate.tech/courses/claude-ai-enablement): Help your whole team work faster and more safely with Claude.
+- [Claude Certified Architect Exam Preparation (CCA-F)](https://clouducate.tech/courses/claude-certified-architect): Exam-focused preparation with scenarios and practice.
+- [GitHub Copilot for Developers](https://clouducate.tech/courses/github-copilot): Turn Copilot into a dependable partner for refactoring, testing and documentation.
+- [AI-Assisted Coding with Codeium](https://clouducate.tech/courses/codeium): Code faster with an AI assistant inside your editor.
+- [Developing Microsoft 365 Agents](https://clouducate.tech/courses/m365-agents): Build and publish agents for Microsoft 365.
+- [Azure AI Agents with AI Foundry and Semantic Kernel](https://clouducate.tech/courses/azure-ai-agents): Build agents on Azure that search, call functions, run code and work together.
+- [AI with the Microsoft Stack](https://clouducate.tech/courses/ai-microsoft-stack): Put Microsoft's AI services to work across your organisation.
+- [AI Mindset Workshop](https://clouducate.tech/courses/ai-mindset-workshop): A lively one-day start that shows your team what AI can do for them.
+- [AI Reboot Programme](https://clouducate.tech/courses/ai-reboot): Refresh your skills for an AI-first workplace.
+- [Microsoft AI Transformation Leader (AB-731)](https://clouducate.tech/courses/ai-transformation-leader-ab731): Prepare for the AB-731 certification and lead AI adoption with confidence.
+- [AI for Finance](https://clouducate.tech/courses/ai-for-finance): AI concepts, tools and use cases for finance work.
+- [AI in Legal and Compliance](https://clouducate.tech/courses/ai-legal-compliance): Use AI for legal and compliance work, and manage the risks.
+- [Generative AI for Marketing](https://clouducate.tech/courses/generative-ai-marketing): Create, personalise and measure campaigns with generative AI.
+- [Data Literacy](https://clouducate.tech/courses/data-literacy): Read, question and explain data with confidence.
+- [Agile in Action](https://clouducate.tech/courses/agile-in-action): Practise agile ways of working through hands-on exercises.
+- [Machine Learning with Python](https://clouducate.tech/courses/python-machine-learning): Python for data science, then your first machine learning models.
+- [Advanced Machine Learning with Python](https://clouducate.tech/courses/advanced-machine-learning-python): Stronger models, better evaluation and tuning.
+- [Machine Learning and MLOps on AWS](https://clouducate.tech/courses/machine-learning-mlops-aws): Prepare data, train and tune models, then ship and monitor them.
+- [Amazon SageMaker](https://clouducate.tech/courses/aws-sagemaker): Build, train and deploy models with SageMaker.
+- [Machine Learning with Databricks](https://clouducate.tech/courses/databricks-machine-learning): Take a model from raw data to production on Databricks.
+- [Generative AI with Databricks](https://clouducate.tech/courses/generative-ai-databricks): Build and govern generative AI applications on Databricks.
+- [Machine Learning and Generative AI with Snowflake Cortex](https://clouducate.tech/courses/snowflake-cortex-ml-genai): Run ML and LLM functions where your data already lives.
+- [Generative AI with Amazon Bedrock](https://clouducate.tech/courses/aws-bedrock): Build, deploy and monitor generative AI applications on AWS with Python.
+- [AWS Professional Programme](https://clouducate.tech/courses/aws-multi-module): A modular AWS programme you can shape to your team's roles.
+- [AWS AI, ML and Bedrock Services](https://clouducate.tech/courses/aws-ai-ml-services): Bedrock, Lex, Comprehend, Rekognition and the data services around them.
+- [AWS Technical Essentials and Data Warehousing](https://clouducate.tech/courses/aws-technical-essentials-warehousing): Core AWS services plus warehousing on Amazon Redshift.
+- [Azure Cloud Fundamentals to Practitioner](https://clouducate.tech/courses/azure-cloud-engineering): Five days across Azure compute, storage, networking, identity and operations.
+- [Cloud Foundations with AWS and Azure](https://clouducate.tech/courses/aws-azure-foundations): Meet both leading clouds and learn how they compare.
+- [Databricks on AWS](https://clouducate.tech/courses/databricks-on-aws): Build a governed medallion lakehouse with pipelines, orchestration and CI/CD.
+- [Amazon S3 and Databricks: Foundations to Good Practice](https://clouducate.tech/courses/aws-s3-databricks): Store data well on S3 and process it with Databricks.
+- [Databricks Data Engineering Bootcamp](https://clouducate.tech/courses/databricks-data-engineering-grads): A two-week bootcamp that makes graduates productive data engineers.
+- [Python, PySpark and Databricks on Azure](https://clouducate.tech/courses/python-pyspark-databricks): Learn Python and Spark, then build pipelines on Databricks.
+- [Databricks SQL for Data Analysts](https://clouducate.tech/courses/databricks-sql-analysts): Query, visualise and share lakehouse data with Databricks SQL.
+- [Data Analysis using Databricks](https://clouducate.tech/courses/data-analysis-databricks): Explore and analyse large datasets on Databricks.
+- [AWS Data Engineering](https://clouducate.tech/courses/aws-data-engineering): Ten days on ingestion, processing, warehousing and orchestration on AWS.
+- [Azure Data Engineering with Synapse](https://clouducate.tech/courses/azure-data-engineering-synapse): Build warehouses and pipelines with Azure Synapse Analytics.
+- [Azure Data Factory](https://clouducate.tech/courses/azure-data-factory): Move and transform data with pipelines, triggers and monitoring.
+- [Microsoft Fabric](https://clouducate.tech/courses/microsoft-fabric): Lakehouses, warehousing, Spark, real-time analytics and Power BI on one platform.
+- [Snowflake with Snowpark](https://clouducate.tech/courses/snowflake-snowpark): Write data pipelines and applications in Python inside Snowflake.
+- [Snowflake Cortex AI](https://clouducate.tech/courses/snowflake-cortex-ai): Forecasting, classification, anomaly detection and LLM functions in Snowflake.
+- [Snowflake SQL](https://clouducate.tech/courses/snowflake-sql): Write confident SQL on Snowflake.
+- [Snowflake with dbt](https://clouducate.tech/courses/snowflake-dbt): Model, test, document and automate transformations with dbt.
+- [dbt (Data Build Tool)](https://clouducate.tech/courses/dbt): Bring software engineering habits to your data transformations.
+- [Apache Hudi](https://clouducate.tech/courses/apache-hudi): Upserts, incremental processing and table services on your data lake.
+- [Apache Polaris](https://clouducate.tech/courses/apache-polaris): An open catalogue for Apache Iceberg tables.
+- [SQL Analysis with Amazon Athena](https://clouducate.tech/courses/sql-aws-athena): Query data in S3 with SQL, without managing servers.
+- [SQL with Real Scenarios](https://clouducate.tech/courses/sql-scenarios): Sharpen SQL through day-wise, scenario-based practice.
+- [Advanced Power BI](https://clouducate.tech/courses/power-bi-advanced): Advanced DAX, modelling, performance and security.
+- [Data Science with Pandas and Power BI](https://clouducate.tech/courses/data-science-pandas-power-bi): Analyse data in Python and present it in Power BI.
+- [Data Analytics](https://clouducate.tech/courses/data-analytics): A structured path from raw data to decisions.
+- [Tableau](https://clouducate.tech/courses/tableau): Connect data, build visuals and tell clear stories with dashboards.
+- [Advanced Tableau](https://clouducate.tech/courses/tableau-advanced): Level of detail expressions, parameters, large data and row-level security.
+- [Qlik Sense](https://clouducate.tech/courses/qlik-sense): Script, model and visualise data, and master set analysis.
+- [Sigma Computing](https://clouducate.tech/courses/sigma-computing): Spreadsheet-style analytics on your cloud warehouse.
+- [Amazon QuickSight](https://clouducate.tech/courses/amazon-quicksight): Query a data lake, build analyses and share dashboards on AWS.
+- [Amazon Quick Suite](https://clouducate.tech/courses/amazon-quick-suite): Move from dashboards to agentic AI with Amazon Quick Suite.
+- [AWS Certified AI Practitioner (AIF-C01)](https://clouducate.tech/courses/aws-ai-practitioner): Exam preparation covering AI, generative AI and responsible AI on AWS.
+- [AWS Solutions Architect Associate (SAA-C03)](https://clouducate.tech/courses/aws-solutions-architect-associate): Exam preparation for designing secure, resilient, fast and cost-aware AWS architectures.
+- [AWS Data Engineer Associate (DEA-C01)](https://clouducate.tech/courses/aws-data-engineer-associate): Exam preparation for building, operating and securing data pipelines on AWS.
+- [Microsoft Azure Fundamentals (AZ-900)](https://clouducate.tech/courses/azure-fundamentals-az900): Exam preparation on cloud concepts, Azure services, management and governance.
+- [Microsoft Azure Administrator (AZ-104)](https://clouducate.tech/courses/azure-administrator-az104): Exam preparation for managing identity, storage, compute, networking and monitoring in Azure.
+- [Microsoft Fabric Data Engineer (DP-700)](https://clouducate.tech/courses/fabric-data-engineer-dp700): Exam preparation for data engineering solutions on Microsoft Fabric.
+- [Databricks Certified Data Engineer Associate](https://clouducate.tech/courses/databricks-data-engineer-associate): Exam preparation on ingestion, transformation, jobs, CI/CD and governance in Databricks.
+- [Databricks Certified Data Engineer Professional](https://clouducate.tech/courses/databricks-data-engineer-professional): Advanced exam preparation for production data engineering on Databricks.
+- [Databricks Certified Generative AI Engineer Associate](https://clouducate.tech/courses/databricks-genai-engineer-associate): Exam preparation for building, deploying and governing generative AI applications on Databricks.
+- [SnowPro Core Certification (COF-C03)](https://clouducate.tech/courses/snowpro-core): Exam preparation on Snowflake architecture, governance, loading, performance and collaboration.
+- [SnowPro Advanced: Data Engineer (DEA-C02)](https://clouducate.tech/courses/snowpro-advanced-data-engineer): Advanced exam preparation for data movement, transformation and performance in Snowflake.
