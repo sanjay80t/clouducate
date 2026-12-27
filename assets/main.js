@@ -11,6 +11,15 @@ const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const bySlug = Object.fromEntries((window.COURSES || []).map(c => [c.s, c]));
 const courseURL = c => `/courses/${c.s}`;
 
+/* opened straight from a folder (file://): the short web addresses need their .html file names */
+if (location.protocol === 'file:') document.addEventListener('click', e => {
+  const a = e.target.closest('a[href^="/"]');
+  if (!a) return;
+  e.preventDefault();
+  const [, page, tail] = a.getAttribute('href').match(/^\/([^?#]*)(.*)$/);
+  location.href = root + (!page || page.endsWith('/') ? `${page}index.html` : `${page}.html`) + tail;
+});
+
 /* menu */
 const menu = $('.menu'), nav = $('#nav'), megaBtn = $('#megabtn'), mega = $('#mega');
 menu.addEventListener('click', () => menu.setAttribute('aria-expanded', nav.classList.toggle('open')));
@@ -48,7 +57,7 @@ palIn.addEventListener('input', renderPalette);
 palIn.addEventListener('keydown', e => {
   if (e.key === 'Escape') { e.preventDefault(); pal.close(); return; }
   const links = $$('a', palList);
-  if (e.key === 'Enter' && links[cursor]) { e.preventDefault(); location.href = links[cursor].href; }
+  if (e.key === 'Enter' && links[cursor]) { e.preventDefault(); links[cursor].click(); }
   const d = { ArrowDown: 1, ArrowUp: -1 }[e.key];
   if (!d || !links.length) return;
   e.preventDefault();
