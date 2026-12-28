@@ -7,7 +7,9 @@
 /topics/aws-azure-cloud-training.html /topics/aws-azure-cloud-training 301
 /topics/data-engineering-training.html /topics/data-engineering-training 301
 /topics/power-bi-tableau-training.html /topics/power-bi-tableau-training 301
-/courses/forward-deployed-engineer.html /courses/forward-deployed-engineer 301
+/topics/agentic-ai-training.html /topics/agentic-ai-training 301
+/topics/databricks-training.html /topics/databricks-training 301
+/fde-program.html /fde-program 301
 /courses/generative-agentic-ai.html /courses/generative-agentic-ai 301
 /courses/claude-code.html /courses/claude-code 301
 /courses/microsoft-365-copilot-agents.html /courses/microsoft-365-copilot-agents 301
@@ -103,6 +105,7 @@
 /career-transformation.html /career-transformation 301
 /news.html /news 301
 /videos.html /videos 301
+/social.html /social 301
 /about.html /about 301
 /guides/what-is-a-forward-deployed-engineer.html /guides/what-is-a-forward-deployed-engineer 301
 /guides/what-is-agentic-ai.html /guides/what-is-agentic-ai 301
@@ -113,3 +116,5 @@
 /become-a-trainer.html /become-a-trainer 301
 /contact.html /contact 301
 /privacy.html /privacy 301
+/courses/forward-deployed-engineer.html /fde-program 301
+/courses/forward-deployed-engineer /fde-program 301

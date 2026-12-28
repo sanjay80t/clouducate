@@ -3,7 +3,7 @@
 > Instructor-led Cloud, Data and AI training. E-1002, 10th Floor, Bhagwati Imperia, Plot No. 1, Sector 9, Ulwe, Navi Mumbai 410206. hello@clouducate.tech
 
 ## Courses
-- [Forward Deployed Engineer (FDE)](https://clouducate.tech/courses/forward-deployed-engineer): A five-week blended programme that turns engineers into client-ready generative and agentic AI specialists.
+- [Forward Deployed Engineer (FDE)](https://clouducate.tech/fde-program): A five-week blended programme that turns engineers into client-ready generative and agentic AI specialists.
 - [Generative AI and Agentic AI](https://clouducate.tech/courses/generative-agentic-ai): Go from prompts to working AI workflows with Copilot, Claude, n8n and RAG, and finish with your own capstone.
 - [Claude Code for Software Engineering](https://clouducate.tech/courses/claude-code): Build, test, debug and review real code with Claude Code, skills, MCP and multi-agent workflows.
 - [Microsoft 365 Copilot and AI Agents](https://clouducate.tech/courses/microsoft-365-copilot-agents): Get more done in Office apps, then build agents with Agent Builder and Copilot Studio.

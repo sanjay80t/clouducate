@@ -9,7 +9,7 @@ const GA_ID = document.body.dataset.ga;
 const make = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const bySlug = Object.fromEntries((window.COURSES || []).map(c => [c.s, c]));
-const courseURL = c => `/courses/${c.s}`;
+const courseURL = c => c.u;
 
 /* opened straight from a folder (file://): the short web addresses need their .html file names */
 if (location.protocol === 'file:') document.addEventListener('click', e => {
@@ -348,6 +348,12 @@ if (GA_ID) {
 $$('.play').forEach(b => b.addEventListener('click', () => {
   if (location.protocol === 'file:') { window.open(`https://www.youtube.com/watch?v=${b.dataset.video}`, '_blank', 'noopener'); return; }
   b.replaceWith(make('iframe', { src: `https://www.youtube-nocookie.com/embed/${b.dataset.video}?autoplay=1&rel=0`, title: b.dataset.title, allow: 'autoplay; encrypted-media; picture-in-picture; fullscreen', allowFullscreen: true }));
+}));
+
+/* LinkedIn posts: load the post only when asked */
+$$('.li-post').forEach(b => b.addEventListener('click', () => {
+  if (location.protocol === 'file:') { window.open(b.dataset.src, '_blank', 'noopener'); return; }
+  b.replaceWith(make('iframe', { src: b.dataset.src, title: b.dataset.title, allowFullscreen: true }));
 }));
 
 /* placement readiness self-check */
