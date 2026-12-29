@@ -3,6 +3,7 @@ wrangler.jsonc
 .git
 .wrangler
 node_modules
+.github
 README.md
 CNAME
 .nojekyll

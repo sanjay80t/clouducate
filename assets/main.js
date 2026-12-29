@@ -356,6 +356,35 @@ $$('.li-post').forEach(b => b.addEventListener('click', () => {
   b.replaceWith(make('iframe', { src: b.dataset.src, title: b.dataset.title, allowFullscreen: true }));
 }));
 
+/* rolling strip of social posts */
+const startRoll = async roll => {
+  const list = $('ul', roll);
+  try {
+    const items = await (await fetch(roll.dataset.feed)).json();
+    const shown = new Set($$('a', list).map(a => a.href));
+    list.prepend(...items.filter(i => !shown.has(i.link) && /^https:\/\//.test(i.link)).map(i =>
+      make('li', {}, make('a', { href: i.link, target: '_blank', rel: 'noopener' },
+        make('img', { src: i.img, alt: '', width: 240, height: 240, loading: 'lazy' }), make('b', { textContent: i.kind }), make('span', { textContent: i.title })))));
+  } catch { /* no feed file, or offline: the strip built into the page still shows */ }
+  if (calm) return;
+  const copies = [...list.children].map(li => {
+    const c = li.cloneNode(true);
+    c.setAttribute('aria-hidden', 'true');
+    $('a', c).tabIndex = -1;
+    return c;
+  });
+  list.style.animationDuration = `${copies.length * 5}s`;
+  list.append(...copies);
+  roll.classList.add('go');
+};
+/* set a strip going only when the visitor gets near it, so it costs nothing while the page loads */
+const near = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  near.unobserve(e.target);
+  startRoll(e.target);
+}), { rootMargin: '200px' });
+$$('.roll').forEach(r => near.observe(r));
+
 /* placement readiness self-check */
 const ready = $('#ready');
 if (ready) ready.addEventListener('change', () => {
